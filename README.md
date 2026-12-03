@@ -136,14 +136,18 @@ While it takes time to find the correct documentation, these functions made the 
 
 ![ggplot2](img/ggplot2.png)
 
-# d3...
-
-(And so on...)
-
-
+# d3:
+<img width="1491" height="877" alt="image" src="https://github.com/user-attachments/assets/c2e7ff75-ea87-446b-8f75-ea218c263f46" />
+# altair:
+<img width="437" height="379" alt="altair" src="https://github.com/user-attachments/assets/d3e06740-f934-46c5-ab22-a56b3cae50d2" />
+# p5:
+<img width="1531" height="875" alt="image" src="https://github.com/user-attachments/assets/b66ee4bf-42c7-49b1-af93-082fd69221c1" />
+# r_ggplot2:
+<img width="2149" height="1382" alt="image" src="https://github.com/user-attachments/assets/4ccac5e3-990b-4865-8099-c264130d3a71" />
+# vega-lite:
+<img width="2287" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8d8c264-171b-4879-960c-15dc75d1d37b" />
 ## Technical Achievements
-- **Proved P=NP**: Using a combination of...
-- **Solved AI Forever**: ...
+I learned::
 
 ### Design Achievements
-- **Re-vamped Apple's Design Philosophy**: As demonstrated in my colorscheme...
+I ____
