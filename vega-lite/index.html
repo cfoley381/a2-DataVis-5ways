@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>A1: Hello World, GitHub and d3</title>
+</head>
+<body>
+<div id="vis"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+<script type="text/javascript">
+    const spec = {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": 1000,
+        "height": 500,
+        "data": { "url": "../penglings.csv", "format": { "type": "csv" } },
+        "mark": { "type": "circle", "size": 60, "opacity": 0.8 },
+        "encoding": {
+            "x": {
+                "field": "flipper_length_mm",
+                "type": "quantitative",
+                "title": "Flipper length (mm)",
+                "scale": { "domain": [160, 240], "nice": true }
+            },
+            "y": {
+                "field": "body_mass_g",
+                "type": "quantitative",
+                "title": "Body mass (g)",
+                "scale": { "domain": [2500, 6500], "zero": false }
+            },
+            "color": { "field": "species", "type": "nominal" },
+            "tooltip": [
+                { "field": "species", "type": "nominal" },
+                { "field": "flipper_length_mm", "type": "quantitative" },
+                { "field": "body_mass_g", "type": "quantitative" }
+            ]
+        }
+    };
+
+    vegaEmbed('#vis', spec, {actions: false}).catch(console.error);
+</script>
+</script>
+</body>
+</html>
