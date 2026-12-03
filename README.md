@@ -151,7 +151,7 @@ While it takes time to find the correct documentation, these functions made the 
 # vega-lite:
 <img width="2287" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8d8c264-171b-4879-960c-15dc75d1d37b" />
 ## Technical Achievements
-I learned::
+I added added a tool tip to my altair and vega-lite graph so that when you hover over a data point it says the species, exact flipper length, body mass. 
 
 ### Design Achievements
-I ____
+Each graph had a background grid I added a legend to altair, r_ggplot, and vega-lite.
